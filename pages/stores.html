@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>المحلات</title>
+  <link rel="stylesheet" href="../css/stores.css">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <a href="index.html">⬅ رجوع</a>
+    <h2>المحلات</h2>
+  </nav>
+
+  <!-- البحث + الفلترة -->
+  <section class="search-filter">
+    <input type="text" id="searchInput" placeholder="ابحث عن محل..."/>
+    <select id="categoryFilter">
+      <option value="all">كل الأنواع</option>
+      <option value="supermarket">سوبر ماركت</option>
+      <option value="pharmacy">صيدلية</option>
+      <option value="clothing">ملابس</option>
+      <option value="herble">عطاره</option>
+      <option value="fruit">فكهاني</option>
+      <option value="electrical">كهربائي</option>
+    </select>
+  </section>
+
+  <!-- عرض المحلات -->
+  <div class="grid" id="storesContainer"></div>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

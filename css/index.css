@@ -1,0 +1,43 @@
+/* الصفحة الرئيسية */
+body{
+  margin:0;
+  background:#0B0B0B;
+  color:white;
+  font-family:Cairo, sans-serif;
+  direction:rtl;
+}
+
+/* Navbar */
+.navbar{
+  background:#1A1A1A;
+  padding:15px 30px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.navbar a{
+  color:white;
+  text-decoration:none;
+  margin-left:15px;
+}
+
+/* Hero */
+.hero{
+  text-align:center;
+  margin-top:100px;
+}
+.hero input{
+  padding:10px;
+  border-radius:8px;
+  border:none;
+  width:250px;
+}
+.btn{
+  background:white;
+  color:black;
+  padding:10px 20px;
+  border-radius:8px;
+  text-decoration:none;
+  margin-left:10px;
+  cursor:pointer;
+}

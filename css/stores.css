@@ -1,0 +1,61 @@
+body{
+  margin:0;
+  background:#0B0B0B;
+  color:white;
+  font-family:Cairo, sans-serif;
+  direction:rtl;
+}
+
+.navbar{
+  background:#1A1A1A;
+  padding:15px 30px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.navbar a{
+  color:white;
+  text-decoration:none;
+  margin-left:15px;
+}
+
+/* البحث والفلترة */
+.search-filter{
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  margin:20px;
+}
+.search-filter input, .search-filter select{
+  padding:10px;
+  border-radius:8px;
+  border:none;
+  width:200px;
+}
+
+/* Grid للمتاجر */
+.grid{
+  padding:30px;
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(200px,1fr));
+  gap:20px;
+}
+
+/* Card لكل محل */
+.card{
+  background:#1A1A1A;
+  padding:15px;
+  border-radius:12px;
+  text-align:center;
+  cursor:pointer;
+  transition:.3s;
+}
+.card img{
+  width:80px;
+  height:80px;
+  border-radius:50%;
+  margin-bottom:10px;
+}
+.card:hover{
+  transform:scale(1.05);
+}

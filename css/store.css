@@ -1,0 +1,54 @@
+body{
+  margin:0;
+  background:#0B0B0B;
+  color:white;
+  font-family:Cairo, sans-serif;
+  direction:rtl;
+}
+
+.navbar{
+  background:#1A1A1A;
+  padding:15px 30px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.navbar a{
+  color:white;
+  text-decoration:none;
+  margin-left:15px;
+}
+
+/* رأس المحل */
+.store-header{
+  text-align:center;
+  margin:20px;
+}
+.store-logo{
+  width:120px;
+  border-radius:50%;
+}
+
+/* Grid للمنتجات */
+.grid{
+  padding:30px;
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(200px,1fr));
+  gap:20px;
+}
+
+/* Card للمنتج */
+.card{
+  background:#1A1A1A;
+  padding:15px;
+  border-radius:12px;
+  text-align:center;
+  cursor:pointer;
+}
+.card button{
+  margin-top:10px;
+  padding:5px 10px;
+  border:none;
+  border-radius:5px;
+  cursor:pointer;
+}

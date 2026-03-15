@@ -1,0 +1,41 @@
+body{
+  margin:0;
+  background:#0B0B0B;
+  color:white;
+  font-family:Cairo, sans-serif;
+  direction:rtl;
+}
+
+.navbar{
+  background:#1A1A1A;
+  padding:15px 30px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.navbar a{
+  color:white;
+  text-decoration:none;
+  margin-left:15px;
+}
+
+.center{
+  text-align:center;
+  margin-top:20px;
+}
+
+/* Grid للسلة */
+.grid{
+  padding:30px;
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(200px,1fr));
+  gap:20px;
+}
+
+/* Card لكل منتج */
+.card{
+  background:#1A1A1A;
+  padding:15px;
+  border-radius:12px;
+  text-align:center;
+}
