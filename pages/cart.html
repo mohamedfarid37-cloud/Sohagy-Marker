@@ -1,22 +1,65 @@
 <!DOCTYPE html>
-<html lang="ar">
+<html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <title>السلة</title>
-  <link rel="stylesheet" href="../css/cart.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>السلة | سوهاجي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/cart.css" />
 </head>
+<body data-page="cart">
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="../index.html" aria-label="الرئيسية">
+        <span class="brand-mark">س</span>
+        <div>
+          <strong>سوهاجي</strong>
+          <small>السلة</small>
+        </div>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="../index.html">الرئيسية</a>
+        <a href="stores.html">المحلات</a>
+        <a class="active" href="cart.html">السلة <span class="badge" id="cartCountBadge">0</span></a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
+    </div>
+  </header>
 
-<body>
+  <main class="page-shell container cart-layout reveal">
+    <section class="cart-items-panel">
+      <div class="section-head simple">
+        <div>
+          <span class="section-kicker">طلبك الحالي</span>
+          <h1>السلة</h1>
+        </div>
+      </div>
+      <div id="cartItemsContainer" class="cart-items-list"></div>
+      <div id="emptyCartState" class="empty-state hidden">
+        <div class="empty-icon">🛒</div>
+        <h2>السلة فاضية</h2>
+        <p>ابدأ من صفحة المحلات واختار المنتجات اللي تحبها.</p>
+        <a href="stores.html" class="primary-btn">اذهب للمحلات</a>
+      </div>
+    </section>
 
-  <!-- Navbar -->
-  <nav class="navbar">
-    <a href="stores.html">⬅ رجوع للتسوق</a>
-  </nav>
+    <aside class="summary-panel">
+      <div class="summary-card">
+        <h2>ملخص الطلب</h2>
+        <div class="summary-row"><span>عدد القطع</span><strong id="summaryItems">0</strong></div>
+        <div class="summary-row"><span>الإجمالي</span><strong id="summaryTotal">0 ج.م</strong></div>
+        <div class="summary-row"><span>رسوم التوصيل</span><strong>30 ج.م</strong></div>
+        <div class="summary-row total"><span>الإجمالي النهائي</span><strong id="summaryFinal">30 ج.م</strong></div>
+        <button id="checkoutBtn" class="primary-btn full">تأكيد الطلب</button>
+        <button id="clearCartBtn" class="ghost-btn full">تفريغ السلة</button>
+      </div>
+    </aside>
+  </main>
 
-  <h2 class="center">سلة المشتريات</h2>
-
-  <!-- عرض محتويات السلة -->
-  <div id="cartItems" class="grid"></div>
-
+  <div id="toast" class="toast"></div>
+  <script src="../js/data.js"></script>
+  <script src="../js/main.js"></script>
 </body>
 </html>

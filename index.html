@@ -1,38 +1,122 @@
 <!DOCTYPE html>
-<html lang="ar">
+<html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <title>سوهاجي ماركت   </title>
-  <meta name="viewport"
-content="width-device-width,
-initial-scale=1.0">
-  <link rel="stylesheet" href="css/index.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>سوهاجي | سوق محلات محلي</title>
+  <meta name="description" content="منصة عرض محلات ومنتجات بشكل احترافي وسريع." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/index.css" />
 </head>
+<body data-page="home">
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="الرئيسية">
+        <span class="brand-mark">س</span>
+        <div>
+          <strong>سوهاجي</strong>
+          <small>سوق محلي للمحلات والطلبات</small>
+        </div>
+      </a>
 
-<body>
+      <nav class="nav-links" id="navLinks">
+        <a class="active" href="index.html">الرئيسية</a>
+        <a href="pages/stores.html">المحلات</a>
+        <a href="pages/cart.html">السلة <span class="badge" id="cartCountBadge">0</span></a>
+      </nav>
 
-  <!-- شريط التنقل -->
-  <nav class="navbar">
-    <h2 class="logo">سوهاجي</h2>
-    <div class="links">
-      <a href="index.html">الرئيسية</a>
-      
-      <a href="pages/stores.html">المحلات</a>
-      <a href="pages/cart.html">السلة</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
     </div>
-  </nav>
+  </header>
 
-  <!-- قسم البطل (Hero) -->
-  <section class="hero">
-    <h1>اطلب كل احتياجاتك لحد البيت</h1>
-    
-    <!-- بحث رئيسي -->
-    <input type="text" id="mainSearch" placeholder="ابحث عن محل أو نوع منتجات..."/>
-   <button class="btn" id="searchBtn">ابحث</button>
+  <main>
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="eyebrow"></span>
+          <h1>اعرض محلاتك ومنتجاتك بشكل يبان من أول لحظة.</h1>
+          <p>تصفح سريع، تصميم داكن أنيق، بحث ذكي، وسلة جاهزة للتجربة.</p>
 
-  </section>
+          <div class="search-box">
+            <div class="search-shell large">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4a6 6 0 104.472 10.001l4.764 4.763 1.414-1.414-4.763-4.764A6 6 0 0010 4zm0 2a4 4 0 110 8 4 4 0 010-8z"></path></svg>
+              <input type="text" id="mainSearch" placeholder="ابحث عن محل أو منتج" autocomplete="off" />
+              <button class="primary-btn" id="searchBtn">بحث</button>
+            </div>
+            <div class="suggestions" id="searchSuggestions"></div>
+          </div>
 
-  <script src="./js/data.js"></script>
-  <script src="./js/main.js"></script>
+          <div class="hero-actions">
+            <a class="primary-btn" href="pages/stores.html">استعرض المحلات</a>
+            <a class="ghost-btn" href="#featured">المميزة</a>
+          </div>
+
+          <div class="stats-row">
+            <article class="stat-card"><strong id="homeStoresCount">0</strong><span>محل</span></article>
+            <article class="stat-card"><strong id="homeProductsCount">0</strong><span>منتج</span></article>
+            <article class="stat-card"><strong>24/7</strong><span>جاهز للعرض</span></article>
+          </div>
+        </div>
+
+        <aside class="hero-panel reveal delay-1">
+          <div class="panel-card">
+            <div class="panel-top">
+              <span class="live-dot"></span>
+              <span>تجربة مباشرة</span>
+            </div>
+            <div class="mini-store-card">
+              <div class="mini-cover">🛍️</div>
+              <div>
+                <h3> </h3>
+                <p>كل محل له صفحة، منتجات، أسعار، وسلة جاهزة.</p>
+              </div>
+            </div>
+            <div class="mini-metrics">
+              <div><span>بحث ذكي</span><strong>اقتراحات فورية</strong></div>
+              <div><span>تصميم داكن</span><strong>شكل احترافي</strong></div>
+              <div><span>سلة جاهزة</span><strong>تجربة كاملة</strong></div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section container reveal">
+      <div class="section-head simple">
+        <div>
+          <span class="section-kicker">أقسام</span>
+          <h2>اختار النوع بسرعة</h2>
+        </div>
+      </div>
+      <div class="quick-cats" id="quickCategories"></div>
+    </section>
+
+    <section class="section container reveal" id="featured">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">محلات مميزة</span>
+         
+        </div>
+        <a class="text-link" href="pages/stores.html">عرض الكل</a>
+      </div>
+      <div class="stores-grid" id="featuredStores"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>سوهاجي © 2026</p>
+      <div class="footer-links">
+        <a href="pages/stores.html">المحلات</a>
+        <a href="pages/cart.html">السلة</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast"></div>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
